@@ -1,0 +1,217 @@
+:root{
+    --primary-color: #618264;
+    --secondary-color: #79AC78;
+    --blanc: #FFF;
+    --couleur-texte: #000;
+    --font-inter: 'Inter', sans-serif;
+    --font-open-sans: 'Open Sans', sans-serif;
+    --font-ibm-plex-sans: 'IBM Plex Sans', sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5px;
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    position: sticky;
+    width: 100%;
+    top: 0;
+    border-radius: 15px;
+}
+
+.image-header{
+    width: 12.3rem;
+    height: 7.9rem;
+}
+
+.nav-header ul{
+    display: flex;
+    list-style: none;
+    gap: 2.8rem;
+}
+
+.nav-header ul a{
+    text-decoration: none;
+    color: var(--couleur-texte);
+    font-size: 2.4rem;
+    font-family: var(--font-inter);
+}
+
+.nav-header ul a:hover{
+    color: var(--primary-color);
+    border-bottom: solid 3px var(--primary-color);
+}
+
+.btn-header{
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: var(--blanc);
+    border: none;
+    border-radius: 3rem;
+    font-size: 2.0rem;
+    font-family: var(--font-inter);
+    cursor: pointer;
+    font-weight: bold;
+    width: 20.3rem;
+    height: 6.9rem;
+    transition: 0.5s;
+    box-shadow: 2px 2px 3px var(--secondary-color);
+}
+
+.menu-header{
+    display: none;
+}
+
+.btn-header:hover{
+    background-color: var(--secondary-color);
+    box-shadow: 4px 4px 5px var(--primary-color);
+}
+
+@media screen and (max-width: 900px) {
+    .nav-header ul{
+        display: none;
+    }
+    .btn-header{
+        display: none;
+    }
+    .menu-header{
+        display: block;
+        cursor: pointer;
+    }
+}
+
+
+/* design de la première section */
+
+.section-1{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 4rem;
+}
+
+.section-1_enfant{
+    height: 62.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* border: solid blue; */
+    row-gap: 2rem;
+}
+.section-1_enfant.un{
+    position: relative;
+    color: white;
+    font-family: var(--font-ibm-plex-sans);
+}
+
+
+.section-1_enfant.un div{
+    position: absolute;
+    bottom: 0;
+    padding: 5.6rem 7.1rem;
+}
+
+.section-1_enfant.un h1{
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.section-1_enfant.un p{
+    font-size: 2rem;
+}
+
+.section-1_enfant_titre{
+    display: flex;
+    justify-content: flex-start;   
+    align-items: center;
+    gap: 15px;
+    /* border: solid red; */
+}
+
+.section-1_enfant_titre h1{
+    font-family: var(--font-ibm-plex-sans);
+}
+.section-1_enfant_titre div{
+    /* border: solid 1px var(--primary-color); */
+    width: 1.3rem;
+    height: 5rem;
+    background-color: var(--primary-color);
+}
+.section-1_enfant_content{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 3rem;
+}
+.sectin-1_enfant_items{
+    display: flex;
+    justify-content: space-between;
+    /* border: solid green;   */
+    gap: 1.6rem;
+}
+
+
+.sectin-1_enfant_items div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.sectin-1_enfant_items div h1{
+    font-size: 2rem;
+    width: 18.9rem;
+    font-family: var(--font-ibm-plex-sans);
+}
+
+.sectin-1_enfant_items div p{
+    font-size: 1.4rem;
+    width: 20.1rem;
+    font-family: var(--font-open-sans);
+}
+
+@media (max-width: 1424px) {
+    .section-1_enfant{
+        width: 100%;
+        height: auto;
+    }
+    .section-1_enfant_content{
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+}
+
+@media (max-width: 540px) {
+    .sectin-1_enfant_items div h1{
+        font-size: 1.6rem;
+        width: 15.8rem;
+    }
+
+    .sectin-1_enfant_items div p{
+        font-size: 1.2rem;
+        width: 10.8rem;
+    }
+
+    .section-1_enfant.un h1{
+        font-size: 1.8rem;
+    }
+
+    .section-1_enfant.un p{
+        font-size: 1.2rem;
+    }
+    .sectin-1_enfant_items img{
+        width: 150px;
+    }
+    .sectin-1_enfant_items{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+}
+
+
