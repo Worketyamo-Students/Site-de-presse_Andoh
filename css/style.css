@@ -13,7 +13,7 @@ header{
     justify-content: space-between;
     align-items: center;
     padding: 10px 5px;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(15px);
     z-index: 100;
     position: sticky;
     width: 100%;
@@ -37,11 +37,19 @@ header{
     color: var(--couleur-texte);
     font-size: 2.4rem;
     font-family: var(--font-inter);
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+    padding: 5px;
+    box-shadow: 1px 1px 18px rgba(255, 255, 255, 0.699);
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.822);
 }
 
 .nav-header ul a:hover{
     color: var(--primary-color);
-    border-bottom: solid 3px var(--primary-color);
+    text-decoration: underline;
+    background: none;
+    box-shadow: none;
+    text-shadow: none;
 }
 
 .btn-header{
@@ -126,7 +134,6 @@ header{
     width: 1.9rem;
     height: 100%;
     background-color: var(--secondary-color);
-    z-index: 100;
 }
 .gradiant{
     position: absolute;
